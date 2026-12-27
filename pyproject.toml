@@ -1,0 +1,13 @@
+[project]
+name = "live-transcript"
+version = "0.1.0"
+description = "A part of Live Transcript, shown as a portfolio project"
+requires-python = ">=3.13"
+dependencies = ["numpy>=2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=9.2"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
